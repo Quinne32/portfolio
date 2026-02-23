@@ -33,7 +33,6 @@ export default function Home() {
           </button>
         </div>
 
-        {/* Dropdown Menu */}
         {isOpen && (
           <ul className="flex flex-col items-center space-y-4 py-6 bg-gray-700 cursor-pointer">
             <li>
@@ -73,7 +72,7 @@ export default function Home() {
             Hello.
           </h1>
           <h1 className="text-center font-bold  text-6xl text-white py-2 ">
-            I'm Queen Anbua
+            I am Queen Anbua
           </h1>
           <p className="text-center text-3xl text-white opacity-70">
             FRONTEND ENGINEER
@@ -107,7 +106,8 @@ export default function Home() {
             working on transitioning into a fullstack developer. When I am not
             coding, I enjoy reading books, watching anything of interest on
             YouTube, watching movies and spending time with my loved ones. I
-            hope I interest you with my little
+            hope I interest you with my little introduction and I look forward
+            to working with you.
           </p>
         </div>
         <div>
@@ -291,6 +291,39 @@ export default function Home() {
                 <h1 className="font-bold">CIVIL ENGINEERING</h1>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white">
+        <div className="container px-8 py-6 mx-auto">
+          <div>
+            <h1 className="text-pink-700 text-center text-lg tracking-widest font-bold">
+              PORTFOLIO
+            </h1>
+            <h1 className="text-black text-center text-2xl font-bold">
+              Check out some of my works
+            </h1>
+            <ul>
+              <li>
+                <a
+                  href="https://queen-pomodoro-timer.netlify.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pomodoro Timer
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://r3f-huds-sync.netlify.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Three.js interactive page
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
